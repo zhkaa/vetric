@@ -1,0 +1,23 @@
+.billing-switch {
+  display: flex;
+  width: fit-content;
+  padding: 0.3125rem;
+  margin: 0.8125rem auto 0;
+  background: var(--switch-bg);
+  border-radius: 6.25rem;
+  outline: 1px solid var(--line-divider);
+}
+
+.billing-switch__option {
+  padding: 0.1875rem 0.5rem;
+  font-size: 0.8125rem;
+  line-height: 1.0625rem;
+  color: var(--switch-ink);
+  border-radius: 6.25rem;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+.billing-switch__option[aria-pressed="true"] {
+  color: #0d0e14;
+  background: #ffffff;
+}

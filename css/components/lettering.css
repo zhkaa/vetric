@@ -1,0 +1,21 @@
+/*
+  Display headings are drawn lettering: every word is an SVG, sized in em,
+  so it wraps and scales like text. The readable text sits next to it
+  in .visually-hidden.
+*/
+.lettering {
+  color: var(--ink);
+}
+
+.lettering__line {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.241em;
+}
+
+.lettering__word {
+  width: auto;
+  height: 1em;
+  overflow: visible;
+  fill: currentcolor;
+}

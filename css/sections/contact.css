@@ -1,0 +1,29 @@
+.contact {
+  display: grid;
+  grid-template-columns: minmax(0, 33.6875rem) minmax(0, 42.1875rem);
+  gap: 2rem;
+}
+
+[data-theme="dark"] .contact__intro {
+  align-self: center;
+}
+
+.contact .title,
+.contact .subtitle {
+  text-align: left;
+}
+
+.contact .subtitle {
+  margin-top: 3.125rem;
+}
+
+@media (max-width: 1060px) {
+  .contact {
+    grid-template-columns: minmax(0, 42.1875rem);
+    justify-content: center;
+  }
+
+  .contact .subtitle {
+    margin-top: 2.3125rem;
+  }
+}

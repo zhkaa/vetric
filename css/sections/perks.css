@@ -1,0 +1,49 @@
+.perks {
+  display: grid;
+  grid-template-columns: repeat(3, 15.75rem);
+  gap: 2.5625rem 4.75rem;
+  justify-content: center;
+}
+
+.perk__head {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.perk__icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 1.875rem;
+  height: 1.875rem;
+  overflow: hidden;
+  color: var(--green);
+  background: linear-gradient(transparent 20%, rgb(150 234 99 / 28%));
+  border-radius: 0.3125rem;
+}
+
+.perk__title {
+  font-size: 0.875rem;
+}
+
+.perk__text {
+  margin-top: 0.875rem;
+  font-family: var(--font-small);
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 960px) {
+  .perks {
+    grid-template-columns: repeat(2, 15.75rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .perks {
+    grid-template-columns: 15.75rem;
+  }
+}

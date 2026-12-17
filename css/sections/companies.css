@@ -1,0 +1,74 @@
+.companies__title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.625rem;
+  text-align: center;
+}
+
+.companies__viewport {
+  margin-top: 2.3125rem;
+}
+
+.companies__track,
+.companies__group {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.companies__group {
+  flex: 1;
+}
+
+/* --h is the height of the logo in the design */
+.companies__group img {
+  width: auto;
+  height: calc(var(--h) * 0.0625rem);
+}
+
+@media (max-width: 1100px) {
+  .companies {
+    max-width: none;
+    padding: 0;
+  }
+
+  .companies__viewport {
+    overflow: hidden;
+  }
+
+  .companies__track {
+    width: max-content;
+  }
+
+  .companies__group {
+    gap: 2.3125rem;
+    padding-right: 2.3125rem;
+  }
+
+  .companies__track.is-running {
+    animation: marquee 36s linear infinite;
+  }
+}
+
+@media (min-width: 1101px) {
+  .companies__group[aria-hidden="true"] {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .companies__group {
+    gap: 1.3438rem;
+    padding-right: 1.3438rem;
+  }
+
+  .companies__group img {
+    height: calc(var(--h) * 0.0364rem);
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}

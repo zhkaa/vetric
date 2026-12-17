@@ -1,0 +1,110 @@
+:root {
+  /* Brand */
+  --green: #96ea63;
+  --green-dark: #1e2f14;
+
+  /* Fonts */
+  --font-main: "Manrope", sans-serif;
+  --font-text: "DM Sans", sans-serif;
+  --font-small: "Urbanist", sans-serif;
+  --font-ui: "Inter", sans-serif;
+  --font-code: "IBM Plex Mono", monospace;
+
+  /* Sizes */
+  --gutter: 1.25rem;
+  --section-gap: clamp(5.1875rem, 8.6vw, 7.75rem);
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #07070a;
+  --surface: #0d0e14;
+  --ink: #ffffff;
+  --ink-soft: #d3d3d6;
+  --ink-muted: #a4a7ae;
+  --ink-faint: #7a7b85;
+  --ink-card: #a6a7ad;
+  --nav: #a6a7ad;
+  --line-header: #212429;
+  --line-footer: #1a1c29;
+  --line-divider: #4d4f5c;
+  --line-button: rgb(255 255 255 / 30%);
+  --line-plan: rgb(255 255 255 / 75%);
+  --line-card: #212429;
+  --price: #797c83;
+  --code: #737479;
+  --badge-bg: #1e2f14;
+  --badge-ink: #96ea63;
+  --switch-bg: #07070a;
+  --switch-ink: #7a7b85;
+  --chip-bg: #07070a;
+  --chip-ink: #cfd3da;
+  --chip-line: #1a1c29;
+  --tag-bg: #0d0f13;
+  --tag-line: #212429;
+  --field-bg: #14151f;
+  --field-ink: #7a7b85;
+  --submit-bg: #ffffff;
+  --submit-ink: #07070a;
+  --glow: rgb(150 234 99), rgb(113 176 74 / 75%), rgb(75 117 50 / 50%), rgb(38 59 25 / 25%), rgb(0 0 0 / 0%);
+  --glow-features: rgb(150 234 99), rgb(114 177 77 / 75%), rgb(79 121 55 / 50%), rgb(43 64 32 / 25%), rgb(7 7 10 / 0%);
+  --services-line: linear-gradient(170deg, #96ea63, #1e2f14);
+  --pro-line: linear-gradient(159deg, #a6cb90, rgb(39 58 27 / 10%));
+  --banner-line: linear-gradient(90deg, #96ea63 -6%, #14151f 29%, #96ea63 66%, #0d0e14 102%);
+  --glow-plan-pro: url("../../assets/images/glow/plan-pro-dark.webp");
+  --glow-banner: url("../../assets/images/glow/banner-dark.webp");
+  --glow-services: url("../../assets/images/glow/services-dark.webp");
+  --glow-teams: url("../../assets/images/glow/teams-dark.webp");
+  --glow-apis: url("../../assets/images/glow/apis-dark.webp");
+  --glow-chains: url("../../assets/images/glow/chains-dark.webp");
+  --glow-web3: url("../../assets/images/glow/web3-dark.webp");
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --ink: #0d0e14;
+  --ink-soft: #212333;
+  --ink-muted: #4d4f5c;
+  --ink-faint: #212333;
+  --ink-card: #4d4f5c;
+  --nav: #212333;
+  --line-header: #a6a7ad;
+  --line-footer: #a6a7ad;
+  --line-divider: #4d4f5c;
+  --line-button: rgb(0 0 0 / 30%);
+  --line-plan: rgb(13 14 20 / 35%);
+  --line-card: #d3d3d6;
+  --price: #797c83;
+  --code: #4d4f5c;
+  --badge-bg: #96ea63;
+  --badge-ink: #07070a;
+  --switch-bg: #07070a;
+  --switch-ink: #ffffff;
+  --chip-bg: #f4f4f5;
+  --chip-ink: #14151f;
+  --chip-line: #7a7b85;
+  --tag-bg: #f4f4f5;
+  --tag-line: rgb(122 123 133 / 75%);
+  --field-bg: #f4f4f5;
+  --field-ink: #4d4f5c;
+  --submit-bg: #0d0e14;
+  --submit-ink: #ffffff;
+  --glow: rgb(150 234 99), rgb(150 234 99 / 0%);
+  --services-line: linear-gradient(#d3d3d6, #d3d3d6);
+  --pro-line: linear-gradient(rgb(13 14 20 / 35%), rgb(13 14 20 / 35%));
+  --banner-line: linear-gradient(#d3d3d6, #d3d3d6);
+  --glow-plan-pro: url("../../assets/images/glow/plan-pro-light.webp");
+  --glow-banner: url("../../assets/images/glow/banner-light.webp");
+  --glow-services: url("../../assets/images/glow/services-light.webp");
+  --glow-teams: url("../../assets/images/glow/teams-light.webp");
+  --glow-apis: none;
+  --glow-chains: none;
+  --glow-web3: none;
+}
